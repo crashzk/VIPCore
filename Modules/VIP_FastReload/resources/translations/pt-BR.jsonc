@@ -1,0 +1,5 @@
+{
+  "vip.fastreload": "Fast Reload",
+  "vip.fastreload.description": "Recarga de arma mais rápida",
+  "vip.fastreload.description.seconds": "Recarrega em {0}s"
+}

@@ -1,0 +1,6 @@
+{
+  "vip.antiflash": "Anti-Flash",
+  "antiflash.Enabled": "[blue]Anti-Flash[default]: [green]Ativado[default]",
+  "antiflash.Disabled": "[blue]Anti-Flash[default]: [red]Desativado[default]",
+  "vip.antiflash.description": "Flashbangs não consegue te cegar."
+}

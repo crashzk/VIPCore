@@ -1,0 +1,10 @@
+{
+  "vip.fov": "Field of View",
+  "vip.fov.description": "Quão amplo é seu fov",
+  "fov.Default": "FOV padrão game",
+  "fov.LittleWider": "Um pouco mais largo",
+  "fov.Wider": "Mais amplo",
+  "fov.Widest": "Mais largo",
+  "fov.On": "FOV definido para {0}",
+  "fov.Off": "FOV desativado"
+}

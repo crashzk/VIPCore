@@ -1,0 +1,5 @@
+{
+    "vip.flags": "Flags",
+    "vip.flags.description": "Desbloqueia {0} permissões de servidor",
+    "vip.flags.description.one": "Desbloqueia uma permissão de servidor"
+}

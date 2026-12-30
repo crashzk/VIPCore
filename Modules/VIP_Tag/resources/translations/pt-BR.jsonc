@@ -1,0 +1,8 @@
+{
+  "hello": "world",
+  "vip.tag": "Chat Tag",
+  "vip.tag.description": "Antes do seu nick no chat",
+  "tag.None": "Sem tag",
+  "tag.On": "Chat Tag definida como {0}",
+  "tag.Off": "Chat Tag removida"
+}
